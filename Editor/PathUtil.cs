@@ -39,10 +39,6 @@ namespace PackageSaveTool
             return string.IsNullOrEmpty(path) ? path : path.Replace('\\', '/');
         }
 
-        /// <summary>
-        /// Unity アセットパス ("Assets/...") を Assets フォルダからの相対パスに変換する。
-        /// 変換できない場合は null。
-        /// </summary>
         public static string GetPathRelativeToAssets(string fullPath)
         {
             if (string.IsNullOrEmpty(fullPath))

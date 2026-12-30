@@ -6,9 +6,6 @@ using UnityEngine;
 
 namespace PackageSaveTool
 {
-    /// <summary>
-    /// フォルダ選択ウィンドウ
-    /// </summary>
     public class FolderSelectionWindow : EditorWindow
     {
         private TreeViewState treeViewState;

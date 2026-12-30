@@ -112,7 +112,6 @@ namespace PackageSaveTool
             GUILayout.EndScrollView();
         }
 
-        #region バージョン管理
         private void ShowVersionIncrementDialog()
         {
             int result = EditorUtility.DisplayDialogComplex(
@@ -168,9 +167,6 @@ namespace PackageSaveTool
                 }
             }
         }
-        #endregion
-
-        #region 保存 / 読み込み機能
         private void OnFoldersSelected(List<string> selectedPaths)
         {
             string destinationPath = EditorUtility.OpenFolderPanel("Select Save Destination", "", "");
@@ -546,9 +542,6 @@ namespace PackageSaveTool
 
             return FolderDiffer.ComparePairs(pairs, includeDeletes: !integrationMode);
         }
-        #endregion
-
-        #region FBXコンポーネントコピー機能
         private void CopyComponentsFromPrefabToFBX()
         {
             string sourcePrefabPath = EditorUtility.OpenFilePanel("Select Source Prefab", "Assets", "prefab");
@@ -600,9 +593,6 @@ namespace PackageSaveTool
             Debug.Log($"Successfully copied components to {relativeSavePath}");
             EditorUtility.RevealInFinder(savePath);
         }
-        #endregion
-
-        #region Animator修復呼び出し
         private List<AnimatorFixReport> ScanAnimatorControllers(
             ICollection<string> assetPathFilter = null,
             bool showWindow = true)
@@ -690,6 +680,5 @@ namespace PackageSaveTool
 
             return false;
         }
-        #endregion
     }
 }

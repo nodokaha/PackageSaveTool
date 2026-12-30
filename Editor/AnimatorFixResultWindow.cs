@@ -4,9 +4,6 @@ using UnityEngine;
 
 namespace PackageSaveTool
 {
-    /// <summary>
-    /// Missing検出・修復結果リスト表示用ウィンドウ
-    /// </summary>
     public class AnimatorFixResultWindow : EditorWindow
     {
         private List<AnimatorFixReport> reports = new List<AnimatorFixReport>();

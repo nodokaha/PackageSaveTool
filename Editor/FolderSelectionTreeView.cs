@@ -8,9 +8,6 @@ using UnityEngine;
 
 namespace PackageSaveTool
 {
-    /// <summary>
-    /// ツリービュー用のアイテム（チェックボックス付き）
-    /// </summary>
     public class FolderTreeItem : TreeViewItem
     {
         public bool isChecked;
@@ -26,9 +23,6 @@ namespace PackageSaveTool
         }
     }
 
-    /// <summary>
-    /// フォルダ選択用ツリービュー
-    /// </summary>
     public class FolderSelectionTreeView : TreeView
     {
         private readonly Dictionary<int, FolderTreeItem> itemDict = new Dictionary<int, FolderTreeItem>();

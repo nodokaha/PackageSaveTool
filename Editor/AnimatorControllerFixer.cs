@@ -6,9 +6,6 @@ using UnityEngine;
 
 namespace PackageSaveTool
 {
-    /// <summary>
-    /// AnimatorController 内のアニメーション欠落（Missing）の自動検知および修復クラス
-    /// </summary>
     public static class AnimatorControllerFixer
     {
         public static List<AnimatorFixReport> ScanMissingClips(AnimatorController controller)

@@ -45,10 +45,6 @@ namespace PackageSaveTool
             return ComparePairs(pairs, includeDeletes);
         }
 
-        /// <summary>
-        /// マニフェストの1エントリ（ファイルまたはフォルダ）を、比較可能なファイル単位のペアに展開する。
-        /// フォルダパスのまま File.Exists すると差分0件になり、確認なしで上書きされてしまう。
-        /// </summary>
         public static void AddExpandedPairs(
             List<DiffFilePair> pairs,
             string relativePath,

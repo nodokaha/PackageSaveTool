@@ -3,9 +3,6 @@ using System.Collections.Generic;
 
 namespace PackageSaveTool
 {
-    /// <summary>
-    /// セマンティックバージョン情報
-    /// </summary>
     [Serializable]
     public class VersionInfo : IComparable<VersionInfo>
     {
@@ -63,9 +60,6 @@ namespace PackageSaveTool
         }
     }
 
-    /// <summary>
-    /// Save時に選択されたAssetsからの相対パス一覧を保持するマニフェスト
-    /// </summary>
     [Serializable]
     public class SelectionManifest
     {
@@ -79,9 +73,6 @@ namespace PackageSaveTool
         public const string Modified = "変更あり";
     }
 
-    /// <summary>
-    /// 修復・検出ログのデータ構造
-    /// </summary>
     public class AnimatorFixReport
     {
         public string ControllerName;
